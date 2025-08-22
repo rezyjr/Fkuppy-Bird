@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fluffy Bird</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Intro Screen -->
+  <div id="introScreen" class="overlay">
+    <div class="intro-card">
+      <h1>🐦 Fluffy Bird 🐦</h1>
+      <p class="credit">Karya: <strong>SMK NEGERI PERCUT 1 SEI TUAN</strong></p>
+      <p class="credit">Kelompok: Rexy, Denis, Gilang</p>
+      <p class="credit">Kelas: XII-RPL2</p>
+      <button id="playBtn" class="glow-btn">Mulai Main 🚀</button>
+    </div>
+  </div>
+
+  <!-- Game Area -->
+  <div id="gameArea" style="display: none;">
+    <div class="game-card">
+      <h2 class="game-title">Fluffy Bird</h2>
+      <div class="scoreboard">
+        <span>Score: <span id="score">0</span></span>
+        <span>Highscore: <span id="highscore">0</span></span>
+        <span>
+          Difficulty: 
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="normal" selected>Normal</option>
+            <option value="hard">Hard</option>
+          </select>
+        </span>
+      </div>
+      <canvas id="gameCanvas" width="400" height="500"></canvas>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
